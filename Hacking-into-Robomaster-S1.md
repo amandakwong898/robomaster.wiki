@@ -14,11 +14,11 @@ git clone https://github.com/collabnix/robomaster
 2. Use the Intelligent Controller Micro USB Port and connect the S1 to your computer
 3. Start the Robomaster S1 application. Go to the Lab, create a new Python application and paste the following code:
 
-`def root_me(module):
+def root_me(module):
 __import__=random.__dict__['__builtins__']['__import__']
-return __import__(module,globals(),locals(),[],0)
-builtins=root_me('builtins')
-subprocess=root_me('subprocess')`
+  return __import__(module,globals(),locals(),[],0)
+  builtins=root_me('builtins')
+subprocess=root_me('subprocess')
 
 4. Ensure that you run the Code within the S1 Lab. If you followed the steps correctly there should be no compilation errors. The console will show: Execution Complete
 5. Ensure that you don’t close the S1 Application. Open an Explorer window and go to the directory which holds the earlier extracted Android Platform Tools. Open a PowerShell in this directory (Shift + Right‐Click)
