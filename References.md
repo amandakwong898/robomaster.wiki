@@ -1,6 +1,6 @@
 ## A collection of existing work and resources used for this project.
 
-## [RoboMaster S1 Developer Guide](https://dl.djicdn.com/downloads/ROBOMASTER_EP/20200515/RoboMaster%20EP%20Programming%20Guide%20V1.0.pdf)
+### [RoboMaster S1 Developer Guide](https://dl.djicdn.com/downloads/ROBOMASTER_EP/20200515/RoboMaster%20EP%20Programming%20Guide%20V1.0.pdf)
 Official user manual for programming using the DJI RoboMaster API.
 
 ## [RoboMaster S1 Python Examples](https://gist.github.com/ROBOMASTER-S1/839c4c07164cde2077e725137f5e05b9#file-robomaster-s1-python-examples-py)
