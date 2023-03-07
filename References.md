@@ -18,5 +18,8 @@ Describes how to implement a finite state machine to create an AI enemy controll
 ### [Coroutines in Python](https://www.geeksforgeeks.org/coroutine-in-python/)
 Approach to handling concurrency in Python.
 
+### [Numerical Integration Basics](https://gafferongames.com/post/integration_basics/)
+Explains the basics of physics integration in game development, including the concept of a fixed time step and how to handle physics calculations using interpolation and extrapolation.
+
 ### [Mobile Robot Kinematics](https://www.cs.cmu.edu/~rasc/Download/AMRobots3.pdf)
 Describes a robotic architecture called the Action Selection Mechanism (ASM), which is designed to enable autonomous robots to select actions based on their current goals, sensory inputs, and other contextual factors, and includes a set of rules and algorithms for decision-making and action execution
