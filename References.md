@@ -1,6 +1,6 @@
 A collection of existing work and resources used for this project.
 
-# [Pylint linter](https://www.jumpingrivers.com/blog/python-linting-guide/)
+## [Pylint linter](https://www.jumpingrivers.com/blog/python-linting-guide/)
 Python linter is used to ensure that the format and style of code adheres to the best coding practices.
 
 # [Finite State Machine Implementation](https://pavcreations.com/finite-state-machine-for-ai-enemy-controller-in-2d/2/)
