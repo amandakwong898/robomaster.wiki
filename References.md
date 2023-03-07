@@ -12,6 +12,9 @@ Collection of code related to DJI's Robomaster S1 and EP.
 ### [Pylint linter](https://www.jumpingrivers.com/blog/python-linting-guide/)
 Python linter is used to ensure that the format and style of code adheres to the best coding practices.
 
+### [PEP 257 – Docstring Conventions](https://peps.python.org/pep-0257/)
+This PEP documents the semantics and conventions associated with Python docstrings.
+
 ### [Finite State Machine Implementation](https://pavcreations.com/finite-state-machine-for-ai-enemy-controller-in-2d/2/)
 Describes how to implement a finite state machine to create an AI enemy controller in a 2D game.
 
