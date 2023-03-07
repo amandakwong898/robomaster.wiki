@@ -1,4 +1,4 @@
-## Prototypes using the RoboMaster S1 and the official app is found in the `/prototypes/` directory. Below is a brief description of the prototypes and their associated function:
+## Prototypes using the RoboMaster S1 and the official app is found in the [/prototypes/](https://github.com/amandakwong898/robomaster/tree/main/prototypes) directory. Below is a brief description of the prototypes and their associated function:
 
 ### [Object distance detection](https://github.com/amandakwong898/robomaster/blob/main/prototypes/move_to_target_prototype.py)
 The RoboMaster is able to detect how far away an object is in millimeters by using the focal length of its camera and the height of the target’s bounding box in millimeters. A helper function converts the height of the target’s bounding box in pixels to millimeters using the DPI resolution of the RoboMaster’s camera.
