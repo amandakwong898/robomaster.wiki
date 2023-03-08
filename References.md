@@ -1,6 +1,6 @@
 ## A collection of existing work and resources used for this project.
 
-## Robomaster Jira Board](https://robomasters1.atlassian.net/jira/software/projects/ROB/boards/1)
+### [Robomaster Jira Board](https://robomasters1.atlassian.net/jira/software/projects/ROB/boards/1)
 Jira Board for the RoboMaster project. Jira should be used to keep track of all actionable items related to this project.
 
 ### [RoboMaster S1 Developer Guide](https://dl.djicdn.com/downloads/ROBOMASTER_EP/20200515/RoboMaster%20EP%20Programming%20Guide%20V1.0.pdf)
