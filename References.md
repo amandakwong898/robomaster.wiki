@@ -39,5 +39,5 @@ Describes how to pull metadata from video file, add annotations to frames, and o
 ### [Bounding rectangles in Python OpenCV](https://code.adonline.id.au/bounding-rectangles-in-python-opencv/)
 Implements two methods in OpenCV to derive a bounding rectangle and extract the relevant values of an object or series of objects in an image.
 
-###[Otsu's Method](https://en.wikipedia.org/wiki/Otsu%27s_method#Algorithm)
+### [Otsu's Method](https://en.wikipedia.org/wiki/Otsu%27s_method#Algorithm)
 Thresholding method that automatically determines the optimal threshold value to separate the foreground and background of an image.
