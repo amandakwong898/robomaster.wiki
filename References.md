@@ -28,4 +28,13 @@ Approach to handling concurrency in Python.
 Explains the basics of physics integration in game development, including the concept of a fixed time step and how to handle physics calculations using interpolation and extrapolation.
 
 ### [Mobile Robot Kinematics](https://www.cs.cmu.edu/~rasc/Download/AMRobots3.pdf)
-Describes a robotic architecture called the Action Selection Mechanism (ASM), which is designed to enable autonomous robots to select actions based on their current goals, sensory inputs, and other contextual factors, and includes a set of rules and algorithms for decision-making and action execution
+Describes a robotic architecture called the Action Selection Mechanism (ASM), which is designed to enable autonomous robots to select actions based on their current goals, sensory inputs, and other contextual factors, and includes a set of rules and algorithms for decision-making and action execution.
+
+### [Processing Video Images Using OpenCV] (https://www.geeksforgeeks.org/python-process-images-of-a-video-using-opencv/)
+Implements frame operations such as Adaptive Threshold, Smoothing, Edge Detection, and Bitwise Operations.
+
+### [Post-processing Video Data in Python](https://www.kaggle.com/code/robikscube/working-with-video-in-python-youtube-tutorial/notebook)
+Describes how to pull metadata from video file, add annotations to frames, and other forms of post-processing.
+
+### [Bounding rectangles in Python OpenCV](https://code.adonline.id.au/bounding-rectangles-in-python-opencv/)
+Implements two methods in OpenCV to derive a bounding rectangle and extract the relevant values of an object or series of objects in an image.
