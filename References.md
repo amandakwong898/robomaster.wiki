@@ -30,7 +30,7 @@ Explains the basics of physics integration in game development, including the co
 ### [Mobile Robot Kinematics](https://www.cs.cmu.edu/~rasc/Download/AMRobots3.pdf)
 Describes a robotic architecture called the Action Selection Mechanism (ASM), which is designed to enable autonomous robots to select actions based on their current goals, sensory inputs, and other contextual factors, and includes a set of rules and algorithms for decision-making and action execution.
 
-### [Processing Video Images Using OpenCV] (https://www.geeksforgeeks.org/python-process-images-of-a-video-using-opencv/)
+### [Processing Video Images Using OpenCV](https://www.geeksforgeeks.org/python-process-images-of-a-video-using-opencv/)
 Implements frame operations such as Adaptive Threshold, Smoothing, Edge Detection, and Bitwise Operations.
 
 ### [Post-processing Video Data in Python](https://www.kaggle.com/code/robikscube/working-with-video-in-python-youtube-tutorial/notebook)
