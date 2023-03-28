@@ -45,5 +45,5 @@ Thresholding method that automatically determines the optimal threshold value to
 ### [Centroid-Based Object Tracking](https://github.com/lev1khachatryan/Centroid-Based_Object_Tracking)
 Provides an implementation of object tracking using centroid-based tracking algorithms in Python, including the MeanShift and CamShift algorithms.
 
-### [Multiple Object Detection](https://github.com/Abhishekjl/OPENCV-)
+### [Centroid Tracker and Counter System](https://github.com/Abhishekjl/OPENCV-)
 Provides the code implementation for a Centroid Tracker and Counter System, which can be used for tracking objects and counting them in real-time from video streams using OpenCV and Python. 
