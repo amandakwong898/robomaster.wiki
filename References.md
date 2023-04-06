@@ -48,5 +48,5 @@ Provides an implementation of object tracking using centroid-based tracking algo
 ### [Centroid Tracker and Counter System](https://github.com/Abhishekjl/OPENCV-)
 Provides the code implementation for a Centroid Tracker and Counter System, which can be used for tracking objects and counting them in real-time from video streams using OpenCV and Python. 
 
-### [Writing JSON Parser in Python] (https://github.com/eatonphil/pj)
+### [Writing JSON Parser in Python](https://github.com/eatonphil/pj)
 This is a small, hand-written library for encoding and decoding JSON strings and objects in Python using recursion and basic string manipulation techniques.
