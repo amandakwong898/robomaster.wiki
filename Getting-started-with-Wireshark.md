@@ -6,7 +6,7 @@
 4. The packets for the loaded program will be be marked as "FTP-DATA" in the Protocol column.
 
 [**Try editing the packets**](https://stackoverflow.com/questions/67931745/insert-remove-and-modify-bytes-from-packet-of-pcap-file-in-linux):
-1. Export the captured packets to plain text with the **Packet Format** option set. (File -> Export File Dissections -> As Plain Text)
+1. Export the captured packets to plain text with **only the Packet Bytes** option set. (File -> Export File Dissections -> As Plain Text)
 2. Modify the captured packets in plain text.
 3. Import the modified packets back to Wireshark. (File -> Import From Hex Dump)
 
