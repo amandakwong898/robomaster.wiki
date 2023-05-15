@@ -50,3 +50,6 @@ Provides the code implementation for a Centroid Tracker and Counter System, whic
 
 ### [Writing JSON Parser in Python](https://github.com/eatonphil/pj)
 This is a small, hand-written library for encoding and decoding JSON strings and objects in Python using recursion and basic string manipulation techniques.
+
+### [Pygame Documentation](https://www.pygame.org/docs/)
+Official documentation for Pygame, a popular Python library for game development.
